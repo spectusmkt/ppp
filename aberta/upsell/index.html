@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sua compra ainda não foi concluída</title>
+<link rel="icon" href="https://biancaribeiro.art.br/ppp/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Meta Pixel (o mesmo da página de vendas) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','842430618938030');fbq('track','PageView',{origem:'pagina-aberta'});
+</script>
+
+<style>
+:root{
+  --paper:#FFFFFF; --mist:#F6F4F1; --line:#E8E3DB; --ink:#1F1C18; --muted:#5F5950;
+  --night:#221E19; --night-2:#2E2922; --on-night:#F7F4EF; --on-night-muted:#C4BBAE;
+  --gold:#F2C76E; --alert:#F2C76E; --alert-ink:#221E19;
+  --cta:#15A05A; --cta-hover:#11884C;
+  --font:"Poppins","Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--font);background:var(--night);color:var(--on-night);line-height:1.5;font-size:1.0625rem}
+a{color:inherit}
+
+/* Barra de aviso */
+.alerta{background:var(--alert);color:var(--alert-ink);text-align:center;font-weight:600;font-size:.95rem;padding:12px 16px;line-height:1.35}
+.alerta .pisca{display:inline-block;animation:pisca 1.6s ease-in-out infinite}
+@keyframes pisca{50%{opacity:.35}}
+
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+
+/* Passos */
+.passos{list-style:none;display:grid;gap:8px;margin:0 auto 26px;max-width:560px}
+.passo{display:flex;align-items:center;gap:12px;background:var(--night-2);border:1px solid #3a342c;border-radius:12px;padding:11px 14px;font-size:.92rem;color:var(--on-night-muted)}
+.passo b{color:var(--on-night);font-weight:600}
+.passo .ic{flex:0 0 28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:.9rem;font-weight:700}
+.passo.feito .ic{background:var(--cta);color:#fff}
+.passo.agora{border-color:var(--gold);color:var(--on-night)}
+.passo.agora .ic{background:var(--gold);color:var(--night)}
+.passo.depois .ic{background:#3a342c;color:var(--on-night-muted)}
+
+/* Headline */
+h1{font-size:clamp(1.375rem,1.05rem + 1.5vw,2rem);font-weight:700;line-height:1.25;text-align:center;margin:0 auto 10px;max-width:680px;text-wrap:balance}
+h1 em{font-style:normal;color:var(--gold)}
+.sub{text-align:center;color:var(--on-night-muted);font-size:.98rem;margin:0 auto 20px;max-width:560px}
+.sub b{color:var(--on-night)}
+
+/* Vídeo */
+.video{max-width:400px;margin:0 auto;border-radius:var(--radius);overflow:hidden;background:#000;box-shadow:0 12px 40px rgba(0,0,0,.45)}
+.som{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;color:var(--on-night-muted);font-size:.88rem}
+
+/* Área da oferta (botões da Hotmart) */
+.oferta{margin:26px auto 0;max-width:560px;text-align:center}
+.oferta.escondida{display:none}
+.oferta-titulo{font-weight:600;font-size:1rem;margin-bottom:12px}
+.widget-hotmart{min-height:56px}
+.widget-vazio{border:2px dashed #4a433a;border-radius:12px;padding:18px;color:var(--on-night-muted);font-size:.88rem;background:var(--night-2)}
+.seguro{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 16px;margin-top:14px;font-size:.82rem;color:var(--on-night-muted)}
+
+/* Bloco PIX */
+.pix{margin:28px auto 0;max-width:560px;background:var(--paper);color:var(--ink);border-radius:var(--radius);padding:18px 18px 20px;text-align:center}
+.pix p{font-size:.95rem;margin-bottom:12px}
+.pix p b{font-weight:600}
+.btn-pix{display:inline-block;background:transparent;color:var(--cta);border:2px solid var(--cta);border-radius:999px;padding:11px 22px;font-weight:600;font-size:.95rem;text-decoration:none}
+.btn-pix:hover{background:var(--cta);color:#fff}
+
+footer{text-align:center;color:#8a8073;font-size:.78rem;padding:0 16px 32px}
+
+@media (prefers-reduced-motion:reduce){.alerta .pisca{animation:none}}
+</style>
+</head>
+<body>
+
+<div class="alerta"><span class="pisca">⚠️</span> Sua compra ainda não foi concluída. Assista ao recado da Bianca antes de fechar esta página.</div>
+
+<main class="wrap">
+
+  <ol class="passos" aria-label="Andamento do seu pedido">
+    <li class="passo feito"><span class="ic">✓</span><span><b>Passo 1:</b> Inscrição no Piano Pop na Prática confirmada</span></li>
+    <li class="passo agora"><span class="ic">▶</span><span><b>Passo 2:</b> Assista ao recado abaixo</span></li>
+    <li class="passo depois"><span class="ic">3</span><span><b>Passo 3:</b> Acesse seu e-mail para entrar no curso</span></li>
+  </ol>
+
+  <!--
+    HEADLINE: ela só serve para fazer a pessoa dar play. Teste uma de cada vez (blocos de 7 dias ou mais).
+    A (ativa): Falta só um passo: gravei um recado rápido pra você que acabou de entrar no Piano Pop
+    B: Não feche esta página: o seu próximo passo pra tocar qualquer música que você ama
+    C: Sua inscrição ainda não está completa. Assista ao vídeo abaixo
+    D: Você já tem o 1º módulo. Veja como completar a sua formação de piano
+  -->
+  <h1><em>Falta só um passo:</em> gravei um recado rápido pra você que acabou de entrar no Piano Pop</h1>
+  <p class="sub">Ative o som e <b>assista até o final</b>. Esse recado aparece só aqui.</p>
+
+  <div class="video">
+    <!-- ====== VTurb · vídeo do upsell da PÁGINA ABERTA (arquivo separado na VTurb, para rastrear à parte).
+         Troque VID_UPSELL_ABERTA (2 lugares) pelo id do player, ex.: 6b03ea961612899403d17add ====== -->
+    <vturb-smartplayer id="vid-VID_UPSELL_ABERTA" style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 177.77777777777777% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer>
+    <script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.converteai.net/3b202027-84cd-4a32-b05f-0770c0097dd0/players/VID_UPSELL_ABERTA/v4/player.js", s.async=!0,document.head.appendChild(s); </script>
+  </div>
+  <p class="som">🔊 Confira se o som do seu celular está ligado</p>
+
+  <section class="oferta" id="oferta">
+    <!-- Widget de 1 clique da Hotmart (etapa de upsell). Os botões são configurados no funil da Hotmart:
+         SIM: "SIM, QUERO COMPLETAR A MINHA FORMAÇÃO"
+         NÃO: "Não, quero seguir só com o Piano Pop"   (mesmo tamanho do SIM, ou bem próximo)
+         O widget lê os parâmetros que a Hotmart coloca na URL: não remova a "?..." do endereço. -->
+    <div class="widget-hotmart">
+      <!-- HOTMART - Sales Funnel Widget -->
+      <div id="hotmart-sales-funnel"></div>
+      <script src="https://checkout.hotmart.com/lib/hotmart-checkout-elements.js"></script>
+      <script>
+      checkoutElements.init('salesFunnel').mount('#hotmart-sales-funnel')
+      </script>
+      <!-- HOTMART - Sales Funnel Widget -->
+    </div>
+    <div class="seguro"><span>🔒 Compra segura pela Hotmart</span><span>✅ 7 dias de garantia</span></div>
+  </section>
+
+  <aside class="pix">
+    <p><b>Pagou o Piano Pop no PIX?</b> Você também pode levar o Método Piano 360 parcelado no cartão.</p>
+    <!-- ====== TROQUE O LINK: checkout normal da Hotmart do Método Piano 360, com a MESMA oferta do upsell ====== -->
+    <a class="btn-pix" id="link-pix" href="https://pay.hotmart.com/CODIGO_DO_PRODUTO?off=uhfydppr" target="_blank" rel="noopener">Clique aqui para parcelar no cartão</a>
+  </aside>
+
+</main>
+
+<footer>© Bianca Ribeiro · Todos os direitos reservados</footer>
+
+<script>
+  /*
+    PÁGINA ABERTA x FECHADA (teste nº 2 do método, depois do teste de preço)
+    0  = aberta: os botões aparecem desde o início (comece assim).
+    Ex.: 300 = fechada: os botões só aparecem aos 5:00 do vídeo (coloque o segundo em que a Bianca fala o preço).
+    Observação: o contador é por tempo na página, não pelo tempo do vídeo.
+  */
+  var REVELAR_BOTOES_EM_SEGUNDOS = 0;
+
+  /* ===== Rastreamento: UTMs + Pixel (mesma lógica da página de vendas) =====
+     Leva utm_*, fbclid, gclid, src, sck e xcod da URL desta página até o checkout do PIX,
+     monta o "sck" (origem|meio|campanha|conteúdo|termo) que a Hotmart mostra na venda
+     e avisa o Pixel quando a pessoa clica no link do PIX. */
+  (function(){
+    var TRACK_KEYS = /^(utm_[a-z_]+|fbclid|gclid|src|sck|xcod)$/i, tracked = {};
+    // No mesmo domínio da página de vendas (biancaribeiro.art.br/ppp/), aproveita as UTMs que ela guardou ("ppp_utm")
+    ["ppp_utm","mp360_utm"].forEach(function(key){
+      [window.localStorage, window.sessionStorage].forEach(function(st){
+        try { var o = JSON.parse(st.getItem(key) || "{}"); for (var k in o) if (o[k]) tracked[k] = o[k]; } catch(e){}
+      });
+    });
+    new URLSearchParams(location.search).forEach(function(v, k){ if (TRACK_KEYS.test(k) && v) tracked[k] = v; });
+    try { sessionStorage.setItem("mp360_utm", JSON.stringify(tracked)); } catch(e){}
+
+    var link = document.getElementById('link-pix');
+    try {
+      var u = new URL(link.href);
+      Object.keys(tracked).forEach(function(k){ if (!u.searchParams.has(k)) u.searchParams.set(k, tracked[k]); });
+      if (!u.searchParams.has("sck")) {
+        var parts = ["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].map(function(k){ return tracked[k] || ""; });
+        if (parts.join("")) u.searchParams.set("sck", parts.join("|"));
+      }
+      link.href = u.toString();
+    } catch(e){}
+
+    link.addEventListener('click', function(){
+      if (window.fbq) fbq('track', 'InitiateCheckout', {content_name: 'Método Piano 360 · Upsell · Aberta · PIX→cartão'});
+    });
+  })();
+
+  (function(){
+    var oferta = document.getElementById('oferta');
+    if (REVELAR_BOTOES_EM_SEGUNDOS > 0) {
+      oferta.classList.add('escondida');
+      setTimeout(function(){ oferta.classList.remove('escondida'); }, REVELAR_BOTOES_EM_SEGUNDOS * 1000);
+    }
+  })();
+</script>
+</body>
+</html>
